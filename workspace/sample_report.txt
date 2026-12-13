@@ -1,0 +1,10 @@
+
+Artificial Intelligence is transforming the modern world.
+It is used in healthcare, education, banking, cybersecurity, and transportation.
+
+AI agents are software systems that can understand instructions, make decisions, and perform tasks using available tools.
+
+However, autonomous AI agents can create security risks.
+An agent might access unauthorized files, delete important data, or send confidential information to external services.
+
+A security gateway can help prevent these risks by checking an agent's actions before allowing them to execute.
